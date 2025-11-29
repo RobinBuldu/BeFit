@@ -1,0 +1,83 @@
+:root {
+    --primary-bg: #ffffff; 
+    --secondary-bg: #1e1e1e;
+    --text-color: #000000;
+    --light-text: #ffffff;
+    --accent-color: #39ff14;
+    --link-color: #55ff33;
+}
+
+html {
+    font-size: 14px;
+    position: relative;
+    min-height: 100%;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+body {
+    margin-bottom: 60px;
+    background-color: var(--primary-bg);
+    color: var(--text-color);
+}
+
+.navbar {
+    background-color: var(--secondary-bg) !important;
+    border-bottom: 2px solid var(--accent-color) !important;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.navbar-light .navbar-brand,
+.navbar-light .navbar-nav .nav-link {
+    color: var(--light-text) !important;
+    transition: color 0.3s ease;
+}
+
+    .navbar-light .navbar-nav .nav-link:hover {
+        color: var(--accent-color) !important;
+    }
+
+.footer {
+    background-color: var(--secondary-bg);
+    border-top: 1px solid var(--accent-color);
+    color: var(--light-text) !important;
+}
+
+.demo-credentials-box {
+    background-color: var(--secondary-bg);
+    color: var(--light-text) !important;
+    border: 1px solid var(--accent-color);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+    .demo-credentials-box h4,
+    .demo-credentials-box h3 {
+        color: var(--accent-color) !important;
+    }
+
+.table {
+    color: var(--text-color);
+}
+
+    .table thead th {
+        color: var(--accent-color);
+        border-bottom: 2px solid var(--accent-color);
+    }
+
+.btn-primary {
+    background-color: var(--accent-color);
+    border-color: var(--accent-color);
+    color: var(--secondary-bg);
+}
+
+    .btn-primary:hover {
+        background-color: #55ff33;
+        border-color: #55ff33;
+        color: var(--secondary-bg);
+    }
